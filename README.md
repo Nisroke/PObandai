@@ -1,2 +1,0 @@
-# PObandai
-bandai repo
